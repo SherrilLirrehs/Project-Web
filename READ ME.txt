@@ -1,0 +1,39 @@
+Almaty's Home Bakery
+
+A simple website about homemade baking, delicious desserts, and easy recipes.
+
+
+About the Project
+
+Almaty's Home Bakery is a small web project created for people who enjoy baking. It provides simple recipes, information about the bakery, and a contact form.
+
+
+Website Pages
+
+Home – Introduction to the bakery and weekly recipe.
+
+About Us – The bakery's story and values.
+
+Recipes – A catalog of recipes with a search function and cooking instructions.
+
+Contacts – Contact information and a message form.
+
+
+Technologies
+
+HTML5
+
+CSS3
+
+JavaScript
+
+
+Features
+
+Recipe search
+
+Detailed cooking instructions
+
+Responsive design
+
+Contact form with input validation
